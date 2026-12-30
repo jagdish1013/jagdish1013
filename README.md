@@ -1,16 +1,22 @@
 ## Hi there 👋
 
-<!--
-**jagdish1013/jagdish1013** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 📚 My Learning Projects
 
-Here are some ideas to get you started:
+Welcome to my learning portfolio! Here I showcase projects developed while learning and practicing programming, Artificial Intelligence and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+
+**1. ANN Classification**
+- Repository: [ANN-Classification](https://github.com/jagdish1013/ANN-Classification)
+
+**2. ANN Power Plant Regression**
+- Repository: [ANN-Power-Plant-Regression](https://github.com/jagdish1013/ANN-Power-Plant-Regression)
+
+**3. CIFAR10 CNN Model**
+- Repository: [CIFAR10-CNN-Model](https://github.com/jagdish1013/jagdish1013-CIFAR10-CNN-Model)
+
+**4. Medical Insurance Fraud Detection**
+- Repository: [AI-Based-Medical-Insurance-Claim-Fraud-Detection](https://github.com/jagdish1013/AI-Based-Medical-Insurance-Claim-Fraud-Detection)
+
+**5. Projects**
+- Repository: [Projects](https://github.com/jagdish1013/projects)
