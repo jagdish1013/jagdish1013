@@ -1,5 +1,45 @@
 ## Hi there 👋
 
+
+# 👋 About Me
+
+Hi, I'm Jagdish Meghwal! I'm passionate about Artificial Intelligence, Machine Learning, and Deep Learning. I enjoy building projects and exploring new technologies.
+
+---
+
+# 🛠️ Technical Skills
+
+### 💻 Programming Languages
+- Python
+- TypeScript
+- HTML
+- C++
+- C
+- MySQL
+  
+
+### 🤖 AI & Machine Learning
+- Artificial Intelligence (AI)
+- Machine Learning (ML)
+- Classification
+- Regression
+
+### 🧠 Deep Learning
+- Artificial Neural Networks (ANN)
+- Convolutional Neural Networks (CNN)
+- Image Classification
+
+### ⚙️ Tools & Technologies
+- Git & GitHub
+- Jupyter Notebook
+
+### 📚 Currently Learning
+- Advanced Machine Learning
+- Deep Learning
+- AI Model Development
+
+
+
 # 📚 My Learning Projects
 
 Welcome to my learning portfolio! Here I showcase projects developed while learning and practicing programming, Artificial Intelligence and Machine Learning.
