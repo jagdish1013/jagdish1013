@@ -20,3 +20,29 @@ Welcome to my learning portfolio! Here I showcase projects developed while learn
 
 **5. Projects**
 - Repository: [Projects](https://github.com/jagdish1013/projects)
+
+
+
+# 💼 Internship Projects
+
+Projects and assignments completed during my internship experience.
+
+### Projects
+
+**1. DecodeLabs Tasks**
+
+- Repository: [decodelabs_tasks](https://github.com/jagdish1013/decodelabs_tasks)
+- Description: Internship tasks and practical assignments.
+
+
+
+# 🏆 Hackathon Projects
+
+Projects developed during hackathons, focusing on innovation and real-world problem-solving.
+
+### Projects
+
+**1. CityPluse-AI**
+
+- Repository: [CityPluse-AI](https://github.com/jagdish1013/CityPluse-AI)
+- Description: AI-based hackathon project.
