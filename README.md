@@ -58,9 +58,6 @@ Welcome to my learning portfolio! Here I showcase projects developed while learn
 **4. Medical Insurance Fraud Detection**
 - Repository: [AI-Based-Medical-Insurance-Claim-Fraud-Detection](https://github.com/jagdish1013/AI-Based-Medical-Insurance-Claim-Fraud-Detection)
 
-**5. Projects**
-- Repository: [Projects](https://github.com/jagdish1013/projects)
-
 
 
 # 💼 Internship Projects
